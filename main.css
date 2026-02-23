@@ -1,0 +1,116 @@
+/*body{
+    background-color: rgb(171, 16, 47);
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    font-size: 80px
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+input{
+    width: 200px;
+    font-size: large;
+    background-color: black;
+    margin-right: 30px;
+    border-radius: 20px;
+    color: aliceblue;
+}
+button{
+    border-radius: 10px;
+    font-size: large;
+}
+.note-title{
+    font-size: large;
+}
+.active{
+    padding-left: 10px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    width: 1000px;
+    height: 800px;
+    background-color: white;
+    position: absolute; 
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    color: black;
+    white-space: pre-wrap;
+    word-break: break-all;
+    
+}*/
+body {
+    background-color: #ab102f;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 { text-align: center; font-size: 3rem; }
+h2 { text-align: center; }
+.create-note {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    background-color: #000;
+    border: 1px solid #555;
+    border-radius: 10px;
+    color: aliceblue;
+}
+
+button {
+    cursor: pointer;
+    padding: 5px 15px;
+    border-radius: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover { opacity: 0.8; }
+
+.note {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px auto;
+    padding: 15px;
+    max-width: 600px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.empty-notes {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+    font-style: italic;
+    list-style: none;
+}
+.active {
+    display: block;
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    overflow-y: auto;
+    z-index: 1000;
+}
